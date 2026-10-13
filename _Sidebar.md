@@ -3,7 +3,7 @@
 **Start**
 
 - [Home](https://github.com/WayneTechLab/WebAppX/wiki/Home)
-- [Unified Template 3.2.0](https://github.com/WayneTechLab/WebAppX/wiki/Unified-Template-Guide)
+- [Unified Template 3.3.0](https://github.com/WayneTechLab/WebAppX/wiki/Unified-Template-Guide)
 - [Managed SYSTEMX Integration](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Standalone-Integration)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
 - [One-Line Install](https://github.com/WayneTechLab/WebAppX/wiki/One-Line-Install)
@@ -19,6 +19,10 @@
 - [Platform Matrix](https://github.com/WayneTechLab/WebAppX/wiki/Platform-Matrix)
 - [Windows Setup](https://github.com/WayneTechLab/WebAppX/wiki/Windows-Setup)
 - [Linux Setup](https://github.com/WayneTechLab/WebAppX/wiki/Linux-Setup)
+
+**HR and Gusto**
+
+- [Gusto HR and Employee Management](https://github.com/WayneTechLab/WebAppX/wiki/Gusto-HR-and-Employee-Management)
 
 **SYSTEMX**
 
