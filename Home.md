@@ -6,6 +6,13 @@ universal upstream. Start with [Standalone SYSTEMX Integration](https://github.c
 [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start), [Agent Y setup for a new app](https://github.com/WayneTechLab/WebAppX/wiki/Agent-Y-New-App-Setup),
 and [Update Log](https://github.com/WayneTechLab/WebAppX/wiki/Update-Log).
 
+The [WebAppX roadmap](https://github.com/WayneTechLab/WebAppX/wiki/WebAppX-Roadmap) now catalogs exactly **1,000 proposed
+TODO items**, 50 in each of 20 areas, with priorities, source pointers, acceptance
+checks and dependencies. JSON, Markdown and CSV views are available with local
+query/validation commands. These future proposals leave reusable SYSTEMX seeds
+blank and do not activate 1,000 tasks or provider operations. The reviewed
+SYSTEMX refresh retains alpha.6 because upstream changed only external docs.
+
 The retained guides below cover Firebase, the LAN builder, Gusto/HR and production kits.
 They describe available workflows; project adoption still requires configuration
 and scoped verification. Public derivatives are reviewed and published separately.
