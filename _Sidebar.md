@@ -6,6 +6,7 @@
 - [Unified Template 3.4.0](https://github.com/WayneTechLab/WebAppX/wiki/Unified-Template-Guide)
 - [Managed SYSTEMX Integration](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Standalone-Integration)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
+- [Template Portals — HR, CMS and CRM](https://github.com/WayneTechLab/WebAppX/wiki/Template-Portals)
 - [One-Line Install](https://github.com/WayneTechLab/WebAppX/wiki/One-Line-Install)
 - [WTL Standard Setup Guide](https://github.com/WayneTechLab/WebAppX/wiki/WTL-Standard-Setup-Guide)
 - [Setup Playbook](https://github.com/WayneTechLab/WebAppX/wiki/Setup-Playbook)
