@@ -8,6 +8,7 @@
 - [WebAppX Roadmap — 1,000 TODOs](https://github.com/WayneTechLab/WebAppX/wiki/WebAppX-Roadmap)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
 - [Template Portals — HR, CMS and CRM](https://github.com/WayneTechLab/WebAppX/wiki/Template-Portals)
+- [Portal Safety and Recovery](https://github.com/WayneTechLab/WebAppX/wiki/Portal-Safety-and-Recovery)
 - [One-Line Install](https://github.com/WayneTechLab/WebAppX/wiki/One-Line-Install)
 - [WTL Standard Setup Guide](https://github.com/WayneTechLab/WebAppX/wiki/WTL-Standard-Setup-Guide)
 - [Setup Playbook](https://github.com/WayneTechLab/WebAppX/wiki/Setup-Playbook)
