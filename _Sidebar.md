@@ -79,3 +79,5 @@
 
 [WayneTechLab.com](https://WayneTechLab.com)
 [Repository](https://github.com/WayneTechLab/WebAppX)
+
+- [Full-stop savepoint](https://github.com/WayneTechLab/WebAppX/wiki/Full-Stop-Savepoint)
