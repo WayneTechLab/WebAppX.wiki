@@ -6,7 +6,25 @@ universal upstream. Start with [Standalone SYSTEMX Integration](https://github.c
 [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start), [Agent Y setup for a new app](https://github.com/WayneTechLab/WebAppX/wiki/Agent-Y-New-App-Setup),
 and [Update Log](https://github.com/WayneTechLab/WebAppX/wiki/Update-Log).
 
-## Current payroll and developer setup checkpoint — locally accepted
+## CRM merges and checklist reconciliation — locally accepted
+
+The [CRM walkthrough](https://github.com/WayneTechLab/WebAppX/wiki/CRM-Duplicates-and-Merges) covers scoped duplicates,
+contact/company preview and atomic apply, complete history, retained drafts and recovery.
+The [adoption guides](https://github.com/WayneTechLab/WebAppX/wiki/Adoption-Contracts) cover fourteen reviewed optional designs.
+
+Current progress: **179 done / 821 remaining**; **+45** from the published 134-item baseline.
+Agent 0 accepted 22 CRM/adoption criteria and 23 additional existing-work criteria.
+Remaining: **38 P1 · 633 P2 · 150 P3**, with **673 local · 109 operator · 39 provider** gates.
+
+All **68 CI stages** and separate Hosting preflight passed on
+`4e025a3b5c21d0accef4e2e02add2c7eff54d589`. Independent review confirmed **226 named browser/rehearsal groups**:
+212 native, 8 HR-disabled and 6 owned LAN. App **3.4.0**, deploy count **0**.
+Read the [current QA receipt](https://github.com/WayneTechLab/WebAppX/blob/main/docs/CRM-ADOPTION-QA-2026-10-15.md),
+[complete reconciliation](https://github.com/WayneTechLab/WebAppX/blob/main/docs/EXISTING-WORK-RECONCILIATION-QA-2026-10-15.md)
+and [execution plan](https://github.com/WayneTechLab/WebAppX/blob/main/docs/WEBAPPX-EXECUTION-PLAN.md).
+Optional designs remain unadopted runtime services. The complete 1,000-item goal remains active.
+
+## Historical payroll and developer setup checkpoint — locally accepted
 
 Agent 0 accepted **twelve original criteria**: **WX-0159/WX-0160** and
 **WX-0011–WX-0014, WX-0016, WX-0019, WX-0020, WX-0022–WX-0024**.
@@ -31,7 +49,7 @@ checks/check groups**: **197 common, 8 HR-disabled and 6 LAN**. The fresh payrol
 suite passed **21 groups and all 35 status meanings**. Hosting preflight exited
 **0** on that source; app **3.4.0** retains **deploy count 0**, with deployment skipped.
 
-The canonical catalog records **134 done / 866 remaining**: **56 P1, 654 P2
+At that payroll/setup checkpoint, the catalog recorded **134 done / 866 remaining**: **56 P1, 654 P2
 and 156 P3**, with **699 local, 127 operator and 40 provider** gates remaining.
 The full 1,000-item goal remains active. Source/wiki publication requires its
 separate direct remote parity check. These local results establish no provider,
