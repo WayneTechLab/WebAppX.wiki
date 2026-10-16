@@ -7,6 +7,7 @@
 - [Managed SYSTEMX Integration](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Standalone-Integration)
 - [WebAppX Roadmap — 1,000 TODOs](https://github.com/WayneTechLab/WebAppX/wiki/WebAppX-Roadmap)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
+- [Developer Setup Contracts](https://github.com/WayneTechLab/WebAppX/wiki/Developer-Setup-Contracts)
 - [Template Portals — HR, CMS and CRM](https://github.com/WayneTechLab/WebAppX/wiki/Template-Portals)
 - [Portal Lifecycle — locally verified HR, CMS and CRM workflows](https://github.com/WayneTechLab/WebAppX/wiki/Portal-Lifecycle)
 - [Portal Safety and Recovery](https://github.com/WayneTechLab/WebAppX/wiki/Portal-Safety-and-Recovery)
@@ -27,6 +28,7 @@
 **HR and Gusto**
 
 - [Gusto HR and Employee Management](https://github.com/WayneTechLab/WebAppX/wiki/Gusto-HR-and-Employee-Management)
+- [Native Payroll Closures and Corrections](https://github.com/WayneTechLab/WebAppX/wiki/HR-Payroll-Controls)
 
 **SYSTEMX**
 
