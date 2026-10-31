@@ -55,6 +55,7 @@
 
 **Agents and tooling**
 
+- [SYSTEMX Host Swarm](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Swarm)
 - [Agent Y Setup for a New App](https://github.com/WayneTechLab/WebAppX/wiki/Agent-Y-New-App-Setup)
 - [Agent Mesh & Tooling Standard](https://github.com/WayneTechLab/WebAppX/wiki/Agent-Mesh-and-Tooling-Standard)
 - [MCP and Agents](https://github.com/WayneTechLab/WebAppX/wiki/MCP-and-Agents)
