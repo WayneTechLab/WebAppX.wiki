@@ -1,6 +1,22 @@
 # WebAppX Wiki
 
-## Current LAN and swarm milestone — 2026-10-30
+## F003/F004 identity and ownership — accepted 2026-10-31
+
+Agent 0 accepted **LAN-00201–LAN-00400**, F003 before F004, at candidate
+`aea59e748f9e9b6f1c953e1cf05b08db51a4d1f0`. The program now has
+**400/10,000 requirements and 80/2,000 capabilities** accepted, with **9,600
+requirements remaining TODO**. All 73 CI stages, 140 identity unit/API tests,
+40 identity browser capabilities, 25 responsive groups, source 55+7, Navigator
+16 and separate Hosting preflight passed. Read the [QA receipt](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-IDENTITY-OWNERSHIP-QA-2026-10-31.md),
+[Identity and Ownership](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Identity-and-Ownership) and
+[active iteration](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-ACTIVE-ITERATION.md).
+
+Ten authenticated CLI worker branches were integrated locally under Agent 0.
+This does not qualify live PR/automatic merge, native IDE/Windows or production.
+Source/wiki publication is verified separately by final remote readback. The
+Code-OSS editor fork remains 32 planned/unchecked tasks with no editor built.
+
+## Historical F002 LAN and swarm milestone — 2026-10-30
 
 The LAN program has **200 accepted requirements / 40 capabilities**, with F001
 and F002 complete and 9,800 requirements remaining. The next hundred was accepted

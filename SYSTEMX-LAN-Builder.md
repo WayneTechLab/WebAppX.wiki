@@ -1,5 +1,31 @@
 # SYSTEMX LAN Builder
 
+## F003/F004 identity and ownership — accepted 2026-10-31
+
+Agent 0 accepted **LAN-00201–LAN-00400**, F003 before F004, at candidate
+`aea59e748f9e9b6f1c953e1cf05b08db51a4d1f0`. The program now has
+**400/10,000 requirements and 80/2,000 capabilities** accepted, with **9,600
+requirements remaining TODO**. All 73 CI stages, 140 identity unit/API tests,
+40 identity browser capabilities, 25 responsive groups, source 55+7, Navigator
+16 and separate Hosting preflight passed. Read the [QA receipt](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-IDENTITY-OWNERSHIP-QA-2026-10-31.md),
+[Identity and Ownership](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Identity-and-Ownership) and
+[active iteration](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-ACTIVE-ITERATION.md).
+
+Ten authenticated CLI worker branches were integrated locally under Agent 0.
+This does not qualify live PR/automatic merge, native IDE/Windows or production.
+Source/wiki publication is verified separately by final remote readback. The
+Code-OSS editor fork remains 32 planned/unchecked tasks with no editor built.
+
+## Responsive workspace and planned editor fork
+
+Sidebar tracks, tabs, component metadata and native forms now flex within the
+available width. Decorative symbols retain accessible labels. Compact screens
+focus one sidebar while keeping pin preferences; device/footer controls wrap.
+The browser layout gate passed all 25 groups from desktop through mobile. The user-requested [Code-OSS fork plan](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-VSCODE-FORK-PLAN.md)
+and [32-item additive backlog](https://github.com/WayneTechLab/WebAppX/blob/main/docs/backlog/LAN-VSCODE-FORK-TODO.md)
+are proposed, with zero accepted items. They do not replace the two fixed catalogs
+or imply a custom editor has been built.
+
 The SYSTEMX LAN Builder is the local management surface for the WTL WebApp Stack G1
 template. It reuses the strongest general ideas from the public
 [WTL-Instatic](https://github.com/WayneTechLab/WTL-Instatic) reference—visual
@@ -23,7 +49,7 @@ no-op behavior accounts for textarea normalization. Read the
 [API reference](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-API-Reference) and
 [source QA receipt](https://github.com/WayneTechLab/WebAppX/blob/main/docs/LAN-SOURCE-REVISION-QA-2026-10-26.md).
 
-**Current acceptance: 200/10,000 requirements and 40/2,000 capabilities.**
+**Historical F002 acceptance: 200/10,000 requirements and 40/2,000 capabilities.**
 F001 and F002 are complete; 9,800 requirements remain TODO. Exactly
 LAN-00101–LAN-00200 are newly accepted at `e1588c4ebe94b1ef5f1557641334d95aee9b8290`; the previous 100 records
 remain unchanged. The source browser adds eligible metadata/filtering, canonical

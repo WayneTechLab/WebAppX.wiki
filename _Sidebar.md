@@ -41,6 +41,8 @@
 - [SYSTEMX Setup and Deployment](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Setup-and-Deployment)
 - [SYSTEMX Webportal](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-WEBPORTAL)
 - [SYSTEMX LAN Builder](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Builder)
+- [LAN Identity and Ownership — 400 accepted requirements](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Identity-and-Ownership)
+- [Tailored Code-OSS Fork — 32 planned tasks](https://github.com/WayneTechLab/WebAppX/blob/main/docs/backlog/LAN-VSCODE-FORK-TODO.md)
 - [SYSTEMX LAN Operations Manual](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Operations-Manual)
 - [SYSTEMX LAN API Reference](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-API-Reference)
 - [Unified Login and Admin Operations](https://github.com/WayneTechLab/WebAppX/wiki/Unified-Login-and-Admin-Operations)
