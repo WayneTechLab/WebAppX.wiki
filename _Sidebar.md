@@ -41,6 +41,8 @@
 - [SYSTEMX Setup and Deployment](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Setup-and-Deployment)
 - [SYSTEMX Webportal](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-WEBPORTAL)
 - [SYSTEMX LAN Builder](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Builder)
+- [LAN Canonical Graph — experimental](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Canonical-Graph)
+- [LAN Versioned API Contracts — experimental](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Versioned-API-Contracts)
 - [LAN Identity and Ownership — 400 accepted requirements](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Identity-and-Ownership)
 - [Tailored Code-OSS Fork — 32 planned tasks](https://github.com/WayneTechLab/WebAppX/blob/main/docs/backlog/LAN-VSCODE-FORK-TODO.md)
 - [SYSTEMX LAN Operations Manual](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-LAN-Operations-Manual)
