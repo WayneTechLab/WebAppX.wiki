@@ -26,7 +26,7 @@ Chromium confirmed that signed-out downloads returned 401, an incorrect password
 left **Load model** disabled, and sign-in followed by **Load model** verified both
 pinned files. The expected reply completed offline with zero network requests.
 The build excluded the private files.
-[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/c077d224fb551913fdede99e65a0ad4c88952561/examples/vite-helpdesk)
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/f1a590f8b1377e9e704d0ba32ce7f5f069bf4c32/examples/vite-helpdesk)
 
 ## Test a multi-turn conversation offline
 
@@ -60,9 +60,17 @@ between browsers. Export and import work offline after sign-in. **Clear chat**
 deletes the saved chat transcript for the current account. The downloaded
 backup remains on disk.
 
+Each successful import automatically saves the account's previous transcript
+as one restore point. Select **Undo import** to recover it. An import into an
+empty chat can also be undone. The restore point survives refresh and signing
+back in. Another import replaces it. Undo, Clear chat, or saving a new completed
+exchange consumes it. Exported backups include the current transcript only.
+
 Chromium verified offline export, rejection of an invalid file, cancellation
 of replacement, and restore after clearing. The restored transcript survived
-sign-out and refresh. Both Vite development and built preview passed.
+sign-out and refresh. Chromium also verified offline Undo of a replacement and
+of an import into an empty chat after refresh. Vite development and built preview
+passed with zero network requests during the offline checks.
 
 ## Choose an integration path
 
