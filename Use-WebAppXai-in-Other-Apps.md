@@ -1,0 +1,48 @@
+# Use WebAppXai in other apps
+
+WebAppXai runs in a browser worker. Your app handles sign-in, access to the model files, and the chat interface. The worker generates replies on the device after the files load. Pilot 004 answered 3 of 32 fresh Help desk questions correctly. Label it as a research pilot and retain your app’s curated help.
+
+## Choose an integration path
+
+- **Apps based on WebAppX.** The template includes runtime v0.1.0, the Help desk, and authenticated downloads. Configure your app’s Firebase sign-in and private asset storage, then follow the [WebAppX Help desk setup](WebAppXai-Help-Desk).
+- **An existing Vite app.** Use the runtime library from the private WebAppXai GitHub repository. You’ll need access to that repository for installation and separate access to the private Hugging Face repository to download the model.
+- **Other web stacks.** Serve the worker and runtime files emitted by the tagged Vite integration at the same origin under `/webappxai/`. Apply the worker’s Content Security Policy and implement the same message protocol below. Validate this path in your own build and browser.
+
+## Install the runtime and get the model
+
+In your Vite app, install the tagged library and commit the lockfile so consumers resolve the same Git commit.
+
+```sh
+npm install git+https://github.com/WayneTechLab/WebAppXai.git#v0.1.0
+```
+
+Add `webappxaiRuntimePlugin()` to your existing Vite plugins. The integration serves and builds the runtime at the origin root. On your production host, set the `Content-Security-Policy` header on `/webappxai/worker.js` to the exported `workerCsp` value. It permits WebAssembly and blocks outbound worker connections.
+
+```js
+import { webappxaiRuntimePlugin, workerCsp } from '@waynetechlab/webappxai/vite'
+```
+
+An authorized operator downloads the pinned files to a private directory outside the public build. Run the verification command from a WebAppXai source checkout that includes the pilot 004 records.
+
+```sh
+hf download SatoshiUNO/WebAppXai model.onnx tokenizer.json --revision 3d067dd52560f34b5001779bc7104416025a72ff --local-dir "$MODEL_DIR"
+python3 scripts/verify_model.py "$MODEL_DIR" --release pilot-004-docs
+```
+
+## Wire up local chat
+
+1. After sign-in, offer a **Load model** button. Serve both files through a same-origin endpoint that checks the user’s access on every download. Keep GitHub and Hugging Face credentials on the operator side.
+2. Verify the downloaded byte lengths and SHA-256 digests against the [pilot 004 model pin](https://github.com/WayneTechLab/WebAppX/blob/0b900b6ddda516b1e62e7fd50d00ed0ac6e4365b/src/webappxai/model-pin.json). The library’s original v0.1.0 release manifest describes pilot 003. Load `model.onnx` as an ArrayBuffer and parse `tokenizer.json` as JSON. Fetch the WASM file as an ArrayBuffer from `/webappxai/runtime/ort-wasm-simd-threaded.wasm`.
+3. Create the worker with `createPilotWorker()` from `@waynetechlab/webappxai`. Send the load message below with the verified files. Enable chat on `ready`, display `chunk` updates and the final `done` response, and surface errors alongside your curated help.
+4. Keep chat history in memory. Terminate the worker and clear the conversation on sign-out. If your app caches model files, key them by user, revision and both digests, verify on reuse, and offer a delete control.
+
+```js
+worker.postMessage({ type: 'load', model, tokenizer, wasm }, [model, wasm])
+// Send after the worker emits ready.
+worker.postMessage({
+  type: 'generate',
+  messages: [{ role: 'user', content: 'What is WebAppX?' }],
+})
+```
+
+Test signed-out access, explicit loading after sign-in, and the smoke question after switching the browser offline. Check the network log for zero requests during generation. If your app caches files, also test refresh and a second user account. [Reference Help desk implementation](https://github.com/WayneTechLab/WebAppX/blob/0b900b6ddda516b1e62e7fd50d00ed0ac6e4365b/src/components/shell/WebAppXaiPanel.tsx) · [Private runtime guide](https://github.com/WayneTechLab/WebAppXai)

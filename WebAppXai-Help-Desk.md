@@ -79,3 +79,8 @@ guidance.”
 That release could migrate the same pilot-003 files from its original cache key
 to its full-revision key without a second download.
 Signing out in another tab closed the chat and left the FAQ available.
+
+## Use the model in another app
+
+Follow the [WebAppXai integration guide](Use-WebAppXai-in-Other-Apps) for
+runtime installation, private model access, local chat and browser checks.
