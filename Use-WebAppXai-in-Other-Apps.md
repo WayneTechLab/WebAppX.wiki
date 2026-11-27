@@ -19,7 +19,12 @@ npm install git+https://github.com/WayneTechLab/WebAppXai.git#v0.1.0
 Add `webappxaiRuntimePlugin()` to your existing Vite plugins. The integration serves and builds the runtime at the origin root. On your production host, set the `Content-Security-Policy` header on `/webappxai/worker.js` to the exported `workerCsp` value. It permits WebAssembly and blocks outbound worker connections.
 
 ```js
-import { webappxaiRuntimePlugin, workerCsp } from '@waynetechlab/webappxai/vite'
+import { defineConfig } from 'vite'
+import { webappxaiRuntimePlugin } from '@waynetechlab/webappxai/vite'
+
+export default defineConfig({
+  plugins: [webappxaiRuntimePlugin()],
+})
 ```
 
 An authorized operator downloads the pinned files to a private directory outside the public build. Run the verification command from a WebAppXai source checkout that includes the pilot 004 records.
@@ -46,3 +51,24 @@ worker.postMessage({
 ```
 
 Test signed-out access, explicit loading after sign-in, and the smoke question after switching the browser offline. Check the network log for zero requests during generation. If your app caches files, also test refresh and a second user account. [Reference Help desk implementation](https://github.com/WayneTechLab/WebAppX/blob/0b900b6ddda516b1e62e7fd50d00ed0ac6e4365b/src/components/shell/WebAppXaiPanel.tsx) · [Private runtime guide](https://github.com/WayneTechLab/WebAppXai)
+
+
+## Verified in a fresh Vite app
+
+On November 27, 2026, a disposable app installed the private GitHub `v0.1.0`
+tag and built with Vite 8.1.6. Chromium passed the same checks in development
+and in Vite preview of the production build. The fixture used a local password
+form and an HTTP-only session cookie. Use your own app's auth provider and
+session validation in deployment.
+
+- A signed-out request for the pinned model returned HTTP 401. An incorrect
+  password left **Load model** disabled.
+- Successful sign-in enabled **Load model**. Neither pilot file was requested
+  before the user selected it.
+- The app fetched both pinned files from its own origin and verified their
+  SHA-256 digests and lengths. The production build contained neither file.
+- After loading, Chromium went offline and answered “What is WebAppX?” with
+  zero network requests. Both modes served the worker with `connect-src 'none'`.
+
+Vite preview verifies the built assets locally. Your deployment needs its own
+authenticated model endpoint and the worker header configured on the host.
