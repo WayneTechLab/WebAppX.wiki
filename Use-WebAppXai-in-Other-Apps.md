@@ -4,14 +4,29 @@ WebAppXai runs in a browser worker. Your app handles sign-in, access to the mode
 
 ## Run the reusable Vite example
 
-The private WebAppXai repository includes a runnable example in
-`examples/vite-helpdesk`. Download and verify the pinned files as shown below,
-then follow the example README for the demo password and startup command.
-Run `npm ci`, install Chromium with `npx playwright install chromium`, and run
-`MODEL_DIR="$MODEL_DIR" npm test` from the example directory. The test confirms
-authorization, explicit model loading, and an exact offline reply in both Vite
-development and built preview. It cleans up its browser, servers, and build.
-[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/main/examples/vite-helpdesk)
+The private WebAppXai repository includes an example in
+`examples/vite-helpdesk` with Firebase email/password sign-in. The Auth
+emulator uses the local `demo-webappxai` project on `127.0.0.1:59099`.
+You can create a test account and sign in without a live Firebase project.
+The browser sends a Firebase ID token to the same-origin model endpoint,
+which verifies it against the emulator.
+
+Download and verify the private files as shown below, then follow the example
+README to install dependencies and start the app. With the Firebase CLI
+installed, run the following from the example directory to test both Vite
+development and built preview. The CLI starts and stops the emulator.
+
+```sh
+npm ci
+npx playwright install chromium
+MODEL_DIR="$MODEL_DIR" firebase emulators:exec --only auth --project demo-webappxai 'npm test'
+```
+
+Chromium confirmed that signed-out downloads returned 401, an incorrect password
+left **Load model** disabled, and sign-in followed by **Load model** verified both
+pinned files. The expected reply completed offline with zero network requests.
+The build excluded the private files.
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/6c2fddd386632346151ec03990c88bf8a36ccc90/examples/vite-helpdesk)
 
 ## Choose an integration path
 
@@ -64,7 +79,7 @@ worker.postMessage({
 Test signed-out access, explicit loading after sign-in, and the smoke question after switching the browser offline. Check the network log for zero requests during generation. If your app caches files, also test refresh and a second user account. [Reference Help desk implementation](https://github.com/WayneTechLab/WebAppX/blob/0b900b6ddda516b1e62e7fd50d00ed0ac6e4365b/src/components/shell/WebAppXaiPanel.tsx) · [Private runtime guide](https://github.com/WayneTechLab/WebAppXai)
 
 
-## Verified in a fresh Vite app
+## Earlier Vite verification before Firebase Auth
 
 On November 27, 2026, a disposable app installed the private GitHub `v0.1.0`
 tag and built with Vite 8.1.6. Chromium passed the same checks in development
