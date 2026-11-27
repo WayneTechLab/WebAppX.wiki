@@ -26,7 +26,7 @@ Chromium confirmed that signed-out downloads returned 401, an incorrect password
 left **Load model** disabled, and sign-in followed by **Load model** verified both
 pinned files. The expected reply completed offline with zero network requests.
 The build excluded the private files.
-[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/aa43ff58d6e8790d21bd9e03070c82dabd5259d4/examples/vite-helpdesk)
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/c077d224fb551913fdede99e65a0ad4c88952561/examples/vite-helpdesk)
 
 ## Test a multi-turn conversation offline
 
@@ -45,6 +45,24 @@ emulator project and endpoint, and Firebase user ID.
 The Chromium test covers offline follow-ups, refresh, account isolation, sign-out
 and sign-in, and deletion that survives reload. The offline phases made zero
 network requests in Vite development and built preview.
+
+## Back up and restore chat history
+
+While signed in, select **Export chat** to download a versioned JSON file
+with up to 100 completed exchanges. The backup is plaintext and contains
+only transcript data and format metadata. Keep it where you want your chat
+history stored.
+
+Choose **Import chat** and select the JSON backup. The example validates
+the file before saving it to the signed-in account. If a transcript already
+exists, confirm replacement or cancel to keep it. You can move a backup
+between browsers. Export and import work offline after sign-in. **Clear chat**
+deletes the saved chat transcript for the current account. The downloaded
+backup remains on disk.
+
+Chromium verified offline export, rejection of an invalid file, cancellation
+of replacement, and restore after clearing. The restored transcript survived
+sign-out and refresh. Both Vite development and built preview passed.
 
 ## Choose an integration path
 
