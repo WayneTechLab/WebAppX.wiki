@@ -26,23 +26,25 @@ Chromium confirmed that signed-out downloads returned 401, an incorrect password
 left **Load model** disabled, and sign-in followed by **Load model** verified both
 pinned files. The expected reply completed offline with zero network requests.
 The build excluded the private files.
-[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/e3d5ba8847d67c96619dcae7dad133d27a60e0bf/examples/vite-helpdesk)
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/aa43ff58d6e8790d21bd9e03070c82dabd5259d4/examples/vite-helpdesk)
 
 ## Test a multi-turn conversation offline
 
-After signing in and loading the model, send a question and then a follow-up.
-The example displays the transcript in the current tab and sends up to seven
-recent messages to the worker, subject to the model's token limit.
+After loading the model, send a question and a follow-up. The example saves
+the last 100 completed exchanges in this browser for the signed-in Firebase
+account. Refreshing the same tab restores sign-in and the transcript. Select
+**Load model** again to continue. The worker receives up to seven recent
+messages, subject to the model's token limit.
 
-**Clear chat** removes the transcript and starts the next prompt without prior
-messages. The model stays loaded. **Sign out** clears the conversation, cancels
-any in-progress load, terminates the worker, and returns to the sign-in form.
+**Clear chat** deletes this account's saved transcript and keeps the model
+loaded. **Sign out** hides the transcript, cancels any model download, and
+terminates the worker. Signing back in as the same user restores saved history.
+Another account gets its own history. Storage is scoped to the browser origin,
+emulator project and endpoint, and Firebase user ID.
 
-The Chromium test goes offline after loading and verifies that the follow-up
-includes the first exchange. It then checks that Clear chat resets the worker
-input and that Sign out empties the transcript and disables model loading and
-sending. Both Vite development and built preview completed with zero requests
-during the offline portion.
+The Chromium test covers offline follow-ups, refresh, account isolation, sign-out
+and sign-in, and deletion that survives reload. The offline phases made zero
+network requests in Vite development and built preview.
 
 ## Choose an integration path
 
