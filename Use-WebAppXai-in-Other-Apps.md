@@ -26,7 +26,23 @@ Chromium confirmed that signed-out downloads returned 401, an incorrect password
 left **Load model** disabled, and sign-in followed by **Load model** verified both
 pinned files. The expected reply completed offline with zero network requests.
 The build excluded the private files.
-[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/6c2fddd386632346151ec03990c88bf8a36ccc90/examples/vite-helpdesk)
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/e3d5ba8847d67c96619dcae7dad133d27a60e0bf/examples/vite-helpdesk)
+
+## Test a multi-turn conversation offline
+
+After signing in and loading the model, send a question and then a follow-up.
+The example displays the transcript in the current tab and sends up to seven
+recent messages to the worker, subject to the model's token limit.
+
+**Clear chat** removes the transcript and starts the next prompt without prior
+messages. The model stays loaded. **Sign out** clears the conversation, cancels
+any in-progress load, terminates the worker, and returns to the sign-in form.
+
+The Chromium test goes offline after loading and verifies that the follow-up
+includes the first exchange. It then checks that Clear chat resets the worker
+input and that Sign out empties the transcript and disables model loading and
+sending. Both Vite development and built preview completed with zero requests
+during the offline portion.
 
 ## Choose an integration path
 
