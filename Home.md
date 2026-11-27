@@ -495,6 +495,7 @@ checkout while keeping production Firebase Hosting clean.
 | If you want to... | Go to |
 | --- | --- |
 | Get a running app in minutes | **[Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)** |
+| Chat with the local model or enable it for a new app | **[WebAppXai Help desk](https://github.com/WayneTechLab/WebAppX/wiki/WebAppXai-Help-Desk)** |
 | Preview native HR portal workflows and selected genuine SDK flows | **[Gusto HR and Employee Management](https://github.com/WayneTechLab/WebAppX/wiki/Gusto-HR-and-Employee-Management)** |
 | Explore independent HR, CMS and CRM runtime demos | **[Template Portals](https://github.com/WayneTechLab/WebAppX/wiki/Template-Portals)** |
 | Delegate one adopted-app task to an installed CLI | **[Agent Y New App Setup](https://github.com/WayneTechLab/WebAppX/wiki/Agent-Y-New-App-Setup)** |

@@ -7,6 +7,7 @@
 - [Managed SYSTEMX Integration](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Standalone-Integration)
 - [WebAppX Roadmap — 1,000 TODOs](https://github.com/WayneTechLab/WebAppX/wiki/WebAppX-Roadmap)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
+- [WebAppXai Help desk](https://github.com/WayneTechLab/WebAppX/wiki/WebAppXai-Help-Desk)
 - [Developer Setup Contracts](https://github.com/WayneTechLab/WebAppX/wiki/Developer-Setup-Contracts)
 - [CRM Duplicates and Merges](https://github.com/WayneTechLab/WebAppX/wiki/CRM-Duplicates-and-Merges)
 - [Adoption Contracts](https://github.com/WayneTechLab/WebAppX/wiki/Adoption-Contracts)
