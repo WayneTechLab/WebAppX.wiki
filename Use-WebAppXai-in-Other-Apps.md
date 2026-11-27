@@ -2,6 +2,17 @@
 
 WebAppXai runs in a browser worker. Your app handles sign-in, access to the model files, and the chat interface. The worker generates replies on the device after the files load. Pilot 004 answered 3 of 32 fresh Help desk questions correctly. Label it as a research pilot and retain your app’s curated help.
 
+## Run the reusable Vite example
+
+The private WebAppXai repository includes a runnable example in
+`examples/vite-helpdesk`. Download and verify the pinned files as shown below,
+then follow the example README for the demo password and startup command.
+Run `npm ci`, install Chromium with `npx playwright install chromium`, and run
+`MODEL_DIR="$MODEL_DIR" npm test` from the example directory. The test confirms
+authorization, explicit model loading, and an exact offline reply in both Vite
+development and built preview. It cleans up its browser, servers, and build.
+[Example and setup commands](https://github.com/WayneTechLab/WebAppXai/tree/main/examples/vite-helpdesk)
+
 ## Choose an integration path
 
 - **Apps based on WebAppX.** The template includes runtime v0.1.0, the Help desk, and authenticated downloads. Configure your app’s Firebase sign-in and private asset storage, then follow the [WebAppX Help desk setup](WebAppXai-Help-Desk).
