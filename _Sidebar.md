@@ -6,6 +6,7 @@
 - [Unified Template 3.4.0](https://github.com/WayneTechLab/WebAppX/wiki/Unified-Template-Guide)
 - [Managed SYSTEMX Integration](https://github.com/WayneTechLab/WebAppX/wiki/SYSTEMX-Standalone-Integration)
 - [WebAppX Roadmap — 1,000 TODOs](https://github.com/WayneTechLab/WebAppX/wiki/WebAppX-Roadmap)
+- [WebApp-OPT audit and replay](https://github.com/WayneTechLab/WebAppX/wiki/WebApp-Optimization)
 - [Quick Start](https://github.com/WayneTechLab/WebAppX/wiki/Quick-Start)
 - [WebAppXai Help desk](https://github.com/WayneTechLab/WebAppX/wiki/WebAppXai-Help-Desk)
 - [Developer Setup Contracts](https://github.com/WayneTechLab/WebAppX/wiki/Developer-Setup-Contracts)
